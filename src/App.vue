@@ -36,7 +36,7 @@ const projects = ref([
   {
     name: "Pensive",
     desc: "A calm, structured workspace where tasks and knowledge live side by side. Plan, execute, and document thinking without losing clarity.",
-    githubLink: "https://github.com/manosanjay-g/hallbooking-app",
+    githubLink: "https://pensive.cloud",
     techStack: ["VueJS", "NodeJS", "ExpressJS", "MongoDB"],
   },
   {
